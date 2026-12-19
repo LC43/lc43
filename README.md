@@ -112,53 +112,9 @@
 <table width="100%" cellpadding="24" cellspacing="0" border="0">
   <tr><td bgcolor="#F0E2C0">
     <h2>Technology &amp; tools</h2>
-    <p><strong>Languages and platforms</strong></p>
-    <table width="100%" cellpadding="8" cellspacing="0" border="0">
-      <tr>
-        <td align="center"><img src="./assets/tech/php.svg" alt="PHP" width="42" height="42" /><br /><sub>PHP</sub></td>
-        <td align="center"><img src="./assets/tech/wordpress.svg" alt="WordPress" width="42" height="42" /><br /><sub>WordPress · Headless</sub></td>
-        <td align="center"><img src="./assets/tech/composer.svg" alt="Composer" width="42" height="42" /><br /><sub>Composer</sub></td>
-        <td align="center"><img src="./assets/tech/gutenberg.svg" alt="Gutenberg" width="42" height="42" /><br /><sub>Gutenberg</sub></td>
-      </tr>
-      <tr>
-        <td align="center"><img src="./assets/tech/javascript.svg" alt="JavaScript" width="42" height="42" /><br /><sub>JavaScript</sub></td>
-        <td align="center"><img src="./assets/tech/typescript.svg" alt="TypeScript" width="42" height="42" /><br /><sub>TypeScript</sub></td>
-        <td align="center"><img src="./assets/tech/react.svg" alt="React" width="42" height="42" /><br /><sub>React</sub></td>
-        <td align="center"><img src="./assets/tech/go.svg" alt="Go" width="42" height="42" /><br /><sub>Go</sub></td>
-      </tr>
-      <tr>
-        <td align="center"><img src="./assets/tech/postgresql.svg" alt="PostgreSQL" width="42" height="42" /><br /><sub>PostgreSQL</sub></td>
-        <td align="center"><img src="./assets/tech/python.svg" alt="Python" width="42" height="42" /><br /><sub>Python</sub></td>
-        <td align="center"><img src="./assets/tech/linux.svg" alt="Linux" width="42" height="42" /><br /><sub>Linux</sub></td>
-        <td align="center"><img src="./assets/tech/nginx.svg" alt="Nginx" width="42" height="42" /><br /><sub>Nginx</sub></td>
-      </tr>
-    </table>
-    <p><strong>AI, APIs, and data</strong></p>
-    <table width="100%" cellpadding="8" cellspacing="0" border="0">
-      <tr>
-        <td align="center"><img src="./assets/tech/huggingface.svg" alt="Hugging Face" width="42" height="42" /><br /><sub>LLMs · search · classification · evaluation</sub></td>
-        <td align="center"><img src="./assets/tech/pytorch.svg" alt="PyTorch" width="42" height="42" /><br /><sub>PyTorch · LoRA</sub></td>
-        <td align="center"><img src="./assets/tech/onnx.svg" alt="ONNX" width="42" height="42" /><br /><sub>ONNX inference</sub></td>
-        <td align="center"><img src="./assets/tech/modelcontextprotocol.svg" alt="Model Context Protocol" width="42" height="42" /><br /><sub>MCP</sub></td>
-      </tr>
-      <tr><td colspan="4" align="center"><img src="./assets/tech/postman.svg" alt="Postman" width="42" height="42" /><br /><sub>REST APIs · integrations</sub></td></tr>
-    </table>
-    <p><strong>Quality, delivery, and accessibility</strong></p>
-    <table width="100%" cellpadding="8" cellspacing="0" border="0">
-      <tr>
-        <td align="center"><img src="./assets/tech/php.svg" alt="PHP" width="42" height="42" /><br /><sub>PHPStan · PHPCS</sub></td>
-        <td align="center"><img src="./assets/tech/jest.svg" alt="Jest" width="42" height="42" /><br /><sub>Jest</sub></td>
-        <td align="center"><img src="./assets/tech/vitest.svg" alt="Vitest" width="42" height="42" /><br /><sub>Vitest</sub></td>
-        <td align="center"><img src="./assets/tech/playwright.svg" alt="Playwright" width="42" height="42" /><br /><sub>Playwright</sub></td>
-      </tr>
-      <tr>
-        <td align="center"><img src="./assets/tech/githubactions.svg" alt="GitHub Actions" width="42" height="42" /><br /><sub>CI/CD · releases</sub></td>
-        <td align="center"><img src="./assets/tech/git.svg" alt="Git" width="42" height="42" /><br /><sub>Git</sub></td>
-        <td align="center"><img src="./assets/tech/docker.svg" alt="Docker" width="42" height="42" /><br /><sub>Docker</sub></td>
-        <td align="center"><img src="./assets/tech/accessibility.svg" alt="Accessibility" width="42" height="42" /><br /><sub>WCAG · ARIA</sub></td>
-      </tr>
-    </table>
-    <p>Also: keyboard and screen-reader support, legacy modernization, logging, production debugging, engineering delivery, mentoring, and technical documentation.</p>
+    <p><img src="./assets/tech-stack.svg" alt="Technology stack: languages and platforms, AI and integrations, quality and delivery" width="100%" /></p>
+    <p>Also: headless WordPress, keyboard and screen-reader support, legacy modernization, logging, production debugging, engineering delivery, mentoring, and technical documentation.</p>
+    <p><sub>Stack card generated with <code>python3 tools/generate-stack-card.py</code>; edit <code>tools/stack-card.json</code> to update the groups and tools.</sub></p>
     <p>My engineering approach is practical: understand the system, define the risk, make the smallest change that improves it, and leave behind checks and documentation that help the next person.</p>
   </td></tr>
 </table>

@@ -1,0 +1,51 @@
+{
+  "title": "Technology & tools",
+  "subtitle": "Tools I use to build, ship, and improve software",
+  "accent": "#C0651A",
+  "background": "#161616",
+  "surface": "#202020",
+  "text": "#F4F1EA",
+  "muted": "#9B9892",
+  "categories": [
+    {
+      "label": "LANGUAGES & PLATFORMS",
+      "tools": [
+        ["PHP", "php"],
+        ["WordPress", "wordpress"],
+        ["Composer", "composer"],
+        ["Gutenberg", "gutenberg"],
+        ["JavaScript", "javascript"],
+        ["TypeScript", "typescript"],
+        ["React", "react"],
+        ["Go", "go"],
+        ["PostgreSQL", "postgresql"],
+        ["Python", "python"],
+        ["Linux", "linux"],
+        ["Nginx", "nginx"]
+      ]
+    },
+    {
+      "label": "AI & INTEGRATIONS",
+      "tools": [
+        ["Hugging Face", "huggingface"],
+        ["PyTorch", "pytorch"],
+        ["ONNX", "onnx"],
+        ["MCP", "modelcontextprotocol"],
+        ["REST APIs", "postman"]
+      ]
+    },
+    {
+      "label": "QUALITY & DELIVERY",
+      "tools": [
+        ["PHPStan · PHPCS", "php"],
+        ["Jest", "jest"],
+        ["Vitest", "vitest"],
+        ["Playwright", "playwright"],
+        ["GitHub Actions", "githubactions"],
+        ["Git", "git"],
+        ["Docker", "docker"],
+        ["WCAG · ARIA", "accessibility"]
+      ]
+    }
+  ]
+}
