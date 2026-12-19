@@ -22,9 +22,11 @@
 
 <img src="./assets/section-current.svg" alt="Currently building" width="100%" />
 
-| **Good Omens Studio** | **Open source tools** | **The AI lab** |
-| --- | --- | --- |
-| WordPress platforms and independent digital products for teams that need reliable engineering. | Frameworks, plugins, and practical tools that make the WordPress ecosystem easier to extend. | Experiments in search, classification, recommendation, evaluation, and coding-agent workflows. |
+<strong>Good Omens Studio</strong><br />WordPress platforms and independent digital products for teams that need reliable engineering.
+
+<strong>Open source tools</strong><br />Frameworks, plugins, and practical tools that make the WordPress ecosystem easier to extend.
+
+<strong>The AI lab</strong><br />Experiments in search, classification, recommendation, evaluation, and coding-agent workflows.
 
 <br />
 
@@ -100,7 +102,7 @@
           <li><strong><a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5</a></strong> — board game AI trained through self play, with ONNX inference, search, and model generated commentary.</li>
           <li><strong>Highway</strong> — a local semantic search and fact checking pipeline evaluated against human labelled claims.</li>
           <li><strong><a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio</a></strong> — video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</li>
-        <li><strong>Kampyr</strong> — an experimental local console for coding-agent sessions, project context, usage, and handoffs; still in active development.</li>
+          <li><strong>Kampyr</strong> — an experimental local console for coding-agent sessions, project context, usage, and handoffs; still in active development.</li>
         </ul>
   </td></tr>
 </table>
@@ -117,12 +119,14 @@
         <td align="center"><img src="./assets/tech/wordpress.svg" alt="WordPress" width="42" height="42" /><br /><sub>WordPress · Headless</sub></td>
         <td align="center"><img src="./assets/tech/composer.svg" alt="Composer" width="42" height="42" /><br /><sub>Composer</sub></td>
         <td align="center"><img src="./assets/tech/gutenberg.svg" alt="Gutenberg" width="42" height="42" /><br /><sub>Gutenberg</sub></td>
-        <td align="center"><img src="./assets/tech/javascript.svg" alt="JavaScript" width="42" height="42" /><br /><sub>JavaScript</sub></td>
-        <td align="center"><img src="./assets/tech/typescript.svg" alt="TypeScript" width="42" height="42" /><br /><sub>TypeScript</sub></td>
       </tr>
       <tr>
+        <td align="center"><img src="./assets/tech/javascript.svg" alt="JavaScript" width="42" height="42" /><br /><sub>JavaScript</sub></td>
+        <td align="center"><img src="./assets/tech/typescript.svg" alt="TypeScript" width="42" height="42" /><br /><sub>TypeScript</sub></td>
         <td align="center"><img src="./assets/tech/react.svg" alt="React" width="42" height="42" /><br /><sub>React</sub></td>
         <td align="center"><img src="./assets/tech/go.svg" alt="Go" width="42" height="42" /><br /><sub>Go</sub></td>
+      </tr>
+      <tr>
         <td align="center"><img src="./assets/tech/postgresql.svg" alt="PostgreSQL" width="42" height="42" /><br /><sub>PostgreSQL</sub></td>
         <td align="center"><img src="./assets/tech/python.svg" alt="Python" width="42" height="42" /><br /><sub>Python</sub></td>
         <td align="center"><img src="./assets/tech/linux.svg" alt="Linux" width="42" height="42" /><br /><sub>Linux</sub></td>
@@ -132,12 +136,12 @@
     <p><strong>AI, APIs, and data</strong></p>
     <table width="100%" cellpadding="8" cellspacing="0" border="0">
       <tr>
-        <td align="center"><img src="./assets/tech/huggingface.svg" alt="Hugging Face" width="42" height="42" /><br /><sub>LLM pipelines · search · classification · evaluation</sub></td>
-        <td align="center"><img src="./assets/tech/pytorch.svg" alt="PyTorch" width="42" height="42" /><br /><sub>PyTorch · LoRA fine-tuning</sub></td>
+        <td align="center"><img src="./assets/tech/huggingface.svg" alt="Hugging Face" width="42" height="42" /><br /><sub>LLMs · search · classification · evaluation</sub></td>
+        <td align="center"><img src="./assets/tech/pytorch.svg" alt="PyTorch" width="42" height="42" /><br /><sub>PyTorch · LoRA</sub></td>
         <td align="center"><img src="./assets/tech/onnx.svg" alt="ONNX" width="42" height="42" /><br /><sub>ONNX inference</sub></td>
         <td align="center"><img src="./assets/tech/modelcontextprotocol.svg" alt="Model Context Protocol" width="42" height="42" /><br /><sub>MCP</sub></td>
-        <td align="center"><img src="./assets/tech/postman.svg" alt="Postman" width="42" height="42" /><br /><sub>REST APIs · integrations</sub></td>
       </tr>
+      <tr><td colspan="4" align="center"><img src="./assets/tech/postman.svg" alt="Postman" width="42" height="42" /><br /><sub>REST APIs · integrations</sub></td></tr>
     </table>
     <p><strong>Quality, delivery, and accessibility</strong></p>
     <table width="100%" cellpadding="8" cellspacing="0" border="0">
@@ -146,6 +150,8 @@
         <td align="center"><img src="./assets/tech/jest.svg" alt="Jest" width="42" height="42" /><br /><sub>Jest</sub></td>
         <td align="center"><img src="./assets/tech/vitest.svg" alt="Vitest" width="42" height="42" /><br /><sub>Vitest</sub></td>
         <td align="center"><img src="./assets/tech/playwright.svg" alt="Playwright" width="42" height="42" /><br /><sub>Playwright</sub></td>
+      </tr>
+      <tr>
         <td align="center"><img src="./assets/tech/githubactions.svg" alt="GitHub Actions" width="42" height="42" /><br /><sub>CI/CD · releases</sub></td>
         <td align="center"><img src="./assets/tech/git.svg" alt="Git" width="42" height="42" /><br /><sub>Git</sub></td>
         <td align="center"><img src="./assets/tech/docker.svg" alt="Docker" width="42" height="42" /><br /><sub>Docker</sub></td>
