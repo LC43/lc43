@@ -1,0 +1,10 @@
+<svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Saltus Framework — modular WordPress engineering</title>
+  <rect width="900" height="300" rx="8" fill="#F0E2C0"/>
+  <path d="M620 40h210v210H620z" stroke="#C0651A" stroke-opacity=".42"/>
+  <path d="M675 75h100v100H675z" stroke="#16494C" stroke-opacity=".6"/>
+  <path d="M725 75v100M675 125h100" stroke="#C0651A" stroke-width="3"/>
+  <text x="78" y="112" fill="#16494C" font-family="Arial Narrow, Arial, sans-serif" font-size="45" letter-spacing="-1">SALTUS FRAMEWORK</text>
+  <text x="80" y="150" fill="#8F4711" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">MODULAR WORDPRESS ENGINEERING</text>
+  <text x="80" y="220" fill="#16494C" fill-opacity=".76" font-family="Georgia, serif" font-size="17">PHP · WordPress · Composer · Headless architecture</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Currently building</title>
+  <rect width="1200" height="150" rx="8" fill="#E9D8B3"/>
+  <path d="M0 148H1200" stroke="#C0651A" stroke-width="4"/>
+  <circle cx="1075" cy="75" r="116" stroke="#C0651A" stroke-opacity=".25"/>
+  <circle cx="1075" cy="75" r="78" stroke="#16494C" stroke-opacity=".18"/>
+  <path d="M1075 30l7 38 38 7-38 7-7 38-7-38-38-7 38-7 7-38Z" fill="#C0651A"/>
+  <text x="52" y="61" fill="#C0651A" font-family="Georgia, serif" font-size="18" font-style="italic">✳ The work in progress</text>
+  <text x="48" y="112" fill="#16494C" font-family="Arial Narrow, Arial, sans-serif" font-size="52" letter-spacing="-1">CURRENTLY BUILDING</text>
+</svg>

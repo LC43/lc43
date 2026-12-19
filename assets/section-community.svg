@@ -1,0 +1,9 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">WordPress community</title>
+  <rect width="1200" height="150" rx="8" fill="#F0E2C0"/>
+  <circle cx="1080" cy="75" r="70" stroke="#C0651A" stroke-width="2" stroke-opacity=".55"/>
+  <circle cx="1080" cy="75" r="35" stroke="#16494C" stroke-opacity=".4"/>
+  <path d="M1080 45v60M1050 75h60" stroke="#C0651A" stroke-opacity=".7"/>
+  <text x="52" y="61" fill="#8F4711" font-family="Georgia, serif" font-size="18" font-style="italic">Beyond the code</text>
+  <text x="48" y="112" fill="#16494C" font-family="Arial Narrow, Arial, sans-serif" font-size="52" letter-spacing="-1">OPEN SOURCE WORKS</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">The AI lab</title>
+  <rect width="1200" height="150" rx="8" fill="#0C3134"/>
+  <path d="M0 148H1200" stroke="#E08A3C" stroke-width="3"/>
+  <circle cx="1080" cy="75" r="105" stroke="#E08A3C" stroke-opacity=".3"/>
+  <circle cx="1080" cy="75" r="60" stroke="#E08A3C" stroke-opacity=".3"/>
+  <path d="M1080 38v74M1043 75h74" stroke="#E08A3C" stroke-opacity=".65"/>
+  <path d="M1080 29l6 40 40 6-40 6-6 40-6-40-40-6 40-6 6-40Z" fill="#E08A3C"/>
+  <text x="52" y="61" fill="#E08A3C" font-family="Georgia, serif" font-size="18" font-style="italic">Experiments, evaluation, and useful questions</text>
+  <text x="48" y="112" fill="#E9D8B3" font-family="Arial Narrow, Arial, sans-serif" font-size="52" letter-spacing="-1">THE AI LAB</text>
+</svg>
