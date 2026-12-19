@@ -33,30 +33,44 @@
 <table width="100%" cellpadding="18" cellspacing="0" border="0">
       <tr>
         <td width="50%" valign="top">
-          <img src="./assets/project-superstatica.svg" alt="Superstatica — deployment infrastructure" width="100%" />
+          <img src="./assets/superstatica-wordmark.svg" alt="Superstatica wordmark from the Good Omens projects page" width="100%" />
           <h3>Superstatica</h3>
           <p>A deployment service for static sites built with Go and PostgreSQL. It runs automated checks, promotes releases atomically, supports rollback, and connects to a WordPress dashboard.</p>
-          <p><code>Go</code> <code>PostgreSQL</code> <code>CI/CD</code> · <a href="https://superstatica.com/">Explore ↗</a></p>
+          <p><a href="https://superstatica.com/">Explore ↗</a></p>
         </td>
         <td width="50%" valign="top">
-          <img src="./assets/project-alkimas.svg" alt="Alkimas — offline-first utility" width="100%" />
-          <h3>Alkimas</h3>
-          <p>An installable currency converter and receipt tool. Rates and preferences stay local with IndexedDB, while scanned menus, price tags, and receipts become useful structured data.</p>
-          <p><code>React</code> <code>TypeScript</code> <code>IndexedDB</code> · <a href="https://alkimas.com/">Visit ↗</a></p>
+          <img src="./assets/omensui-emblem.webp" alt="Omens UI emblem from the Good Omens projects page" width="100%" />
+          <h3>Omens UI</h3>
+          <p>A typed React form engine that turns Codestar and Saltus-style configuration into modern WordPress admin screens.</p>
+          <p><a href="https://omensui.com/">Visit Omens UI ↗</a></p>
         </td>
       </tr>
       <tr>
         <td width="50%" valign="top">
-          <img src="./assets/project-saltus.svg" alt="Saltus Framework — modular WordPress engineering" width="100%" />
+          <img src="./assets/project-saltus-card.svg" alt="Saltus model code card shown on the Good Omens projects page" width="100%" />
           <h3>Saltus Framework</h3>
-          <p>A modular foundation for WordPress plugins and themes. I helped design the framework and modernize it for headless and API driven projects.</p>
-          <p><code>PHP</code> <code>WordPress</code> <code>Composer</code> · <a href="https://github.com/SaltusDev/saltus-framework">View framework ↗</a></p>
+          <p>A modular foundation for WordPress plugins and themes. I helped design the framework and modernize it for headless and API-driven projects.</p>
+          <p><a href="https://saltus.dev/">Visit Saltus ↗</a></p>
         </td>
         <td width="50%" valign="top">
-          <img src="./assets/kampyr-screenshot.webp" alt="Kampyr coding-agent session console" width="100%" />
-          <h3>Kampyr</h3>
-          <p>A local console for reviewing coding-agent sessions, keeping project context, and handing off work.</p>
-          <p><code>Local tooling</code> <code>Context</code> <code>Handoffs</code> · <a href="https://github.com/LC43">See the work ↗</a></p>
+          <div align="center"><img src="./assets/project-zuhora-mark.svg" alt="Zuhora emblem from the Good Omens projects page" width="42%" /></div>
+          <h3>Zuhora</h3>
+          <p>A world-time planner that makes overlapping working hours visible through a precise, celestial interface.</p>
+          <p><a href="https://zuhora.com/">Visit Zuhora ↗</a></p>
+        </td>
+      </tr>
+      <tr>
+        <td width="50%" valign="top">
+          <div align="center"><img src="./assets/project-alkimas-mark.svg" alt="Alkimas emblem from the Good Omens projects page" width="42%" /></div>
+          <h3>Alkimas</h3>
+          <p>An installable currency converter and receipt tool. It reads rates from menus and receipts, works offline, and keeps its calculations decimal-exact.</p>
+          <p><a href="https://alkimas.com/">Visit Alkimas ↗</a></p>
+        </td>
+        <td width="50%" valign="top">
+          <img src="./assets/project-interactive-globes.svg" alt="Interactive Globes artwork from the Good Omens plugins page" width="100%" />
+          <h3>Interactive Globes</h3>
+          <p>A WordPress plugin for adding interactive 3D globes and data-driven world maps to a site.</p>
+          <p><a href="https://wpinteractiveglobes.com/">Visit Interactive Globes ↗</a></p>
         </td>
       </tr>
 </table>
@@ -86,7 +100,7 @@
           <li><strong><a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5</a></strong> — board game AI trained through self play, with ONNX inference, search, and model generated commentary.</li>
           <li><strong>Highway</strong> — a local semantic search and fact checking pipeline evaluated against human labelled claims.</li>
           <li><strong><a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio</a></strong> — video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</li>
-          <li><strong>Kampyr</strong> — a project intelligence tool for context, sessions, usage, execution history, and agent handoffs.</li>
+        <li><strong>Kampyr</strong> — an experimental local console for coding-agent sessions, project context, usage, and handoffs; still in active development.</li>
         </ul>
   </td></tr>
 </table>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-labelledby="title">
+  <title id="title">Alkimas emblem</title>
+  <defs>
+    <mask id="ring"><circle cx="70" cy="70" r="56" fill="#fff"/><circle cx="70" cy="70" r="40" fill="#000"/></mask>
+    <pattern id="scales" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.5" fill="none" stroke="#3C3489" stroke-width=".8"/></pattern>
+  </defs>
+  <circle cx="70" cy="70" r="56" fill="#26215C" mask="url(#ring)"/>
+  <circle cx="70" cy="70" r="56" fill="url(#scales)" mask="url(#ring)" transform="translate(-.887 .681)"/>
+  <circle cx="70" cy="70" r="56" fill="none" stroke="#BA7517" stroke-width="14" stroke-dasharray="134 46" mask="url(#ring)"/>
+  <circle cx="70" cy="70" r="56" fill="none" stroke="#72480e" stroke-width="2"/>
+  <circle cx="70" cy="70" r="40" fill="none" stroke="#72480e" stroke-width="2"/>
+  <circle cx="70" cy="70" r="48" fill="none" stroke="#EF9F27" stroke-width=".8" stroke-dasharray="3 5"/>
+  <circle cx="70" cy="14" r="9" fill="#BA7517"/><circle cx="70" cy="14" r="5" fill="#26215C"/><circle cx="70" cy="14" r="2.5" fill="#EF9F27"/>
+  <polygon points="70,44 97,89 43,89" fill="#26215C" stroke="#72480e" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="70,55 87,83 53,83" fill="#BA7517"/><circle cx="70" cy="73" r="4" fill="#fac775"/>
+</svg>
