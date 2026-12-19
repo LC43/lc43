@@ -35,13 +35,13 @@
 <table width="100%" cellpadding="18" cellspacing="0" border="0">
       <tr>
         <td width="50%" valign="top">
-          <img src="./assets/superstatica-wordmark.svg" alt="Superstatica wordmark from the Good Omens projects page" width="100%" />
+          <img src="./assets/project-panels/superstatica.webp" alt="Superstatica project slide artwork" width="100%" />
           <h3>Superstatica</h3>
           <p>A deployment service for static sites built with Go and PostgreSQL. It runs automated checks, promotes releases atomically, supports rollback, and connects to a WordPress dashboard.</p>
           <p><a href="https://superstatica.com/">Explore ↗</a></p>
         </td>
         <td width="50%" valign="top">
-          <img src="./assets/omensui-emblem.webp" alt="Omens UI emblem from the Good Omens projects page" width="100%" />
+          <img src="./assets/project-panels/omensui.webp" alt="Omens UI project slide artwork" width="100%" />
           <h3>Omens UI</h3>
           <p>A typed React form engine that turns Codestar and Saltus-style configuration into modern WordPress admin screens.</p>
           <p><a href="https://omensui.com/">Visit Omens UI ↗</a></p>
@@ -49,13 +49,13 @@
       </tr>
       <tr>
         <td width="50%" valign="top">
-          <img src="./assets/project-saltus-card.svg" alt="Saltus model code card shown on the Good Omens projects page" width="100%" />
+          <img src="./assets/project-panels/saltus.webp" alt="Saltus project slide artwork" width="100%" />
           <h3>Saltus Framework</h3>
           <p>A modular foundation for WordPress plugins and themes. I helped design the framework and modernize it for headless and API-driven projects.</p>
           <p><a href="https://saltus.dev/">Visit Saltus ↗</a></p>
         </td>
         <td width="50%" valign="top">
-          <div align="center"><img src="./assets/project-zuhora-mark.svg" alt="Zuhora emblem from the Good Omens projects page" width="42%" /></div>
+          <img src="./assets/project-panels/zuhora.webp" alt="Zuhora project slide artwork" width="100%" />
           <h3>Zuhora</h3>
           <p>A world-time planner that makes overlapping working hours visible through a precise, celestial interface.</p>
           <p><a href="https://zuhora.com/">Visit Zuhora ↗</a></p>
@@ -63,13 +63,13 @@
       </tr>
       <tr>
         <td width="50%" valign="top">
-          <div align="center"><img src="./assets/project-alkimas-mark.svg" alt="Alkimas emblem from the Good Omens projects page" width="42%" /></div>
+          <img src="./assets/project-panels/alkimas.webp" alt="Alkimas project slide artwork" width="100%" />
           <h3>Alkimas</h3>
           <p>An installable currency converter and receipt tool. It reads rates from menus and receipts, works offline, and keeps its calculations decimal-exact.</p>
           <p><a href="https://alkimas.com/">Visit Alkimas ↗</a></p>
         </td>
         <td width="50%" valign="top">
-          <img src="./assets/project-interactive-globes.svg" alt="Interactive Globes artwork from the Good Omens plugins page" width="100%" />
+          <img src="./assets/project-panels/interactive-globes.webp" alt="Interactive Globes artwork from the Good Omens plugins page" width="100%" />
           <h3>Interactive Globes</h3>
           <p>A WordPress plugin for adding interactive 3D globes and data-driven world maps to a site.</p>
           <p><a href="https://wpinteractiveglobes.com/">Visit Interactive Globes ↗</a></p>
@@ -114,7 +114,7 @@
     <h2>Technology &amp; tools</h2>
     <p><img src="./assets/tech-stack.svg" alt="Technology stack: languages and platforms, AI and integrations, quality and delivery" width="100%" /></p>
     <p>Also: headless WordPress, keyboard and screen-reader support, legacy modernization, logging, production debugging, engineering delivery, mentoring, and technical documentation.</p>
-    <p><sub>Stack card generated with <code>python3 tools/generate-stack-card.py</code>; edit <code>tools/stack-card.json</code> to update the groups and tools.</sub></p>
+    <p><sub>Stack card: <code>python3 tools/generate-stack-card.py</code> · Project panels: <code>python3 tools/build-project-panels.py</code></sub></p>
     <p>My engineering approach is practical: understand the system, define the risk, make the smallest change that improves it, and leave behind checks and documentation that help the next person.</p>
   </td></tr>
 </table>
