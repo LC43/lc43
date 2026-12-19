@@ -20,25 +20,17 @@
 
 <br />
 
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr><td bgcolor="#E9D8B3">
-    <img src="./assets/section-current.svg" alt="Currently building" width="100%" />
-    <table width="100%" cellpadding="20" cellspacing="0" border="0">
-      <tr>
-        <td width="33%" valign="top"><strong>Good Omens Studio</strong><br /><sub>WordPress platforms and independent digital products for teams that need reliable engineering.</sub></td>
-        <td width="33%" valign="top"><strong>Open source tools</strong><br /><sub>Frameworks, plugins, and practical tools that make the WordPress ecosystem easier to extend.</sub></td>
-        <td width="33%" valign="top"><strong>The AI lab</strong><br /><sub>Experiments in search, classification, recommendation, evaluation, and coding-agent workflows.</sub></td>
-      </tr>
-    </table>
-  </td></tr>
-</table>
+<img src="./assets/section-current.svg" alt="Currently building" width="100%" />
+
+| **Good Omens Studio** | **Open source tools** | **The AI lab** |
+| --- | --- | --- |
+| WordPress platforms and independent digital products for teams that need reliable engineering. | Frameworks, plugins, and practical tools that make the WordPress ecosystem easier to extend. | Experiments in search, classification, recommendation, evaluation, and coding-agent workflows. |
 
 <br />
 
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr><td bgcolor="#DFC79B">
-    <img src="./assets/section-work.svg" alt="Selected work" width="100%" />
-    <table width="100%" cellpadding="18" cellspacing="0" border="0">
+<img src="./assets/section-work.svg" alt="Selected work" width="100%" />
+
+<table width="100%" cellpadding="18" cellspacing="0" border="0">
       <tr>
         <td width="50%" valign="top">
           <img src="./assets/project-superstatica.svg" alt="Superstatica — deployment infrastructure" width="100%" />
@@ -67,8 +59,6 @@
           <p><code>Local tooling</code> <code>Context</code> <code>Handoffs</code> · <a href="https://github.com/LC43">See the work ↗</a></p>
         </td>
       </tr>
-    </table>
-  </td></tr>
 </table>
 
 <br />
@@ -87,11 +77,10 @@
 
 <br />
 
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr><td bgcolor="#0C3134">
-    <img src="./assets/section-lab.svg" alt="The AI lab" width="100%" />
-    <table width="100%" cellpadding="24" cellspacing="0" border="0">
-      <tr><td bgcolor="#E9D8B3">
+<img src="./assets/section-lab.svg" alt="The AI lab" width="100%" />
+
+<table width="100%" cellpadding="24" cellspacing="0" border="0">
+  <tr><td>
         <p>I use side projects to test ideas, learn unfamiliar systems, and turn questions into working software.</p>
         <ul>
           <li><strong><a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5</a></strong> — board game AI trained through self play, with ONNX inference, search, and model generated commentary.</li>
@@ -99,8 +88,6 @@
           <li><strong><a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio</a></strong> — video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</li>
           <li><strong>Kampyr</strong> — a project intelligence tool for context, sessions, usage, execution history, and agent handoffs.</li>
         </ul>
-      </td></tr>
-    </table>
   </td></tr>
 </table>
 
@@ -118,19 +105,16 @@
 
 <br />
 
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr><td bgcolor="#F0E2C0">
-    <img src="./assets/section-community.svg" alt="WordPress community" width="100%" />
-    <table width="100%" cellpadding="24" cellspacing="0" border="0">
-      <tr><td>
+<img src="./assets/section-community.svg" alt="WordPress community" width="100%" />
+
+<table width="100%" cellpadding="24" cellspacing="0" border="0">
+  <tr><td>
         <p>I help bring contributors together through WordCamp organizing, Contributor Days, workshops, and volunteer coordination.</p>
         <ul>
           <li><strong>WordCamp Asia 2027</strong> — organizing team, Contributor Day workshops, do_action inspired hackathon, and contributor onboarding.</li>
           <li><strong>WordCamp Europe</strong> — former team manager and core organizer for international volunteer teams.</li>
           <li><strong>WordPress Portugal</strong> — Contributor Day organizer, workshop facilitator, and meetup speaker.</li>
         </ul>
-      </td></tr>
-    </table>
   </td></tr>
 </table>
 
