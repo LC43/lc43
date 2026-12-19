@@ -31,7 +31,7 @@ def number_of_rows(tool_count: int) -> int:
     return (tool_count + COLS - 1) // COLS
 
 
-def read_icon(icon_name: str) -> tuple[str, str]:
+def read_icon(icon_name: str) -> tuple[str, str, str]:
     if not re.fullmatch(r"[a-z0-9-]+", icon_name):
         raise ValueError(f"Invalid icon name: {icon_name!r}")
     path = ICON_DIR / f"{icon_name}.svg"
@@ -39,12 +39,15 @@ def read_icon(icon_name: str) -> tuple[str, str]:
         raise ValueError(f"Missing icon file: {path.relative_to(ROOT)}")
     root = ET.parse(path).getroot()
     view_box = root.attrib.get("viewBox", "0 0 24 24")
+    fill = root.attrib.get("fill", "")
+    if fill.lower() in {"#000", "#000000", "black"}:
+        fill = "#F4F1EA"
     contents = "".join(
         ET.tostring(child, encoding="unicode")
         for child in root
         if child.tag.rsplit("}", 1)[-1] != "title"
     )
-    return view_box, contents
+    return view_box, fill, contents
 
 
 def render(config: dict) -> str:
@@ -92,12 +95,13 @@ def render(config: dict) -> str:
             if not isinstance(tool, list) or len(tool) != 2:
                 raise ValueError(f"Each tool in {label} must be [label, icon]")
             tool_label, icon = map(str, tool)
-            view_box, contents = read_icon(icon)
+            view_box, fill, contents = read_icon(icon)
             col, row = index % COLS, index // COLS
             x = PAD + col * CELL_WIDTH
             iy = grid_y + row * CELL_HEIGHT
-            out.append(f'<svg x="{x}" y="{iy}" width="24" height="24" viewBox="{escape(view_box)}" aria-hidden="true">{contents}</svg>')
-            out.append(f'<text x="{x + 31}" y="{iy + 16}" fill="{colors["text"]}" font-family="Arial, sans-serif" font-size="11">{escape(tool_label)}</text>')
+            fill_attr = f' fill="{escape(fill)}"' if fill else ""
+            out.append(f'<svg x="{x}" y="{iy}" width="30" height="30" viewBox="{escape(view_box)}"{fill_attr} aria-hidden="true">{contents}</svg>')
+            out.append(f'<text x="{x + 39}" y="{iy + 19}" fill="{colors["text"]}" font-family="Arial, sans-serif" font-size="12">{escape(tool_label)}</text>')
         y += 37 + number_of_rows(len(tools)) * CELL_HEIGHT
 
     out.append("</svg>")
