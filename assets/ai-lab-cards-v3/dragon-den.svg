@@ -5,8 +5,8 @@
   <rect x="28" y="22" width="1144" height="856" rx="54" fill="#16494C" stroke="#2E6665" stroke-width="3"/>
   <rect x="54" y="48" width="1092" height="326" rx="43" fill="#E8B98D"/>
   <circle cx="1033" cy="92" r="116" fill="#FFFFFF" opacity=".12"/>
-  <circle cx="1042" cy="105" r="48" fill="#0C3134"/>
-  <path d="M1020 127L1065 82M1037 82H1065V110" fill="none" stroke="#E8B98D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1042" cy="205" r="48" fill="#0C3134"/>
+  <path d="M1020 227L1065 182M1037 182H1065V210" fill="none" stroke="#E8B98D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="88" y="205" class="header-title">Dragon Den</text>
   <text x="86" y="610" class="description">AI powered video commentary with dragon</text><text x="86" y="642" class="description">personas, live chat, and LoRA fine tuning.</text>
   <text x="86" y="732" class="meta">★  VIDEO   ·   LORA   ·   LIVE CHAT</text>

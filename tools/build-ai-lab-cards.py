@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "assets" / "ai-lab-cards-v2"
+OUTPUT = ROOT / "assets" / "ai-lab-cards-v3"
 
 CARDS = [
     {
@@ -90,8 +90,8 @@ def build_card(card: dict[str, object]) -> str:
   <rect x="28" y="22" width="1144" height="856" rx="54" fill="#16494C" stroke="#2E6665" stroke-width="3"/>
   <rect x="54" y="48" width="1092" height="326" rx="43" fill="{color}"/>
   <circle cx="1033" cy="92" r="116" fill="#FFFFFF" opacity=".12"/>
-  <circle cx="1042" cy="105" r="48" fill="#0C3134"/>
-  <path d="M1020 127L1065 82M1037 82H1065V110" fill="none" stroke="{color}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1042" cy="205" r="48" fill="#0C3134"/>
+  <path d="M1020 227L1065 182M1037 182H1065V210" fill="none" stroke="{color}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   {title_svg}
   {description_svg}
   <text x="86" y="{meta_y}" class="meta">{escape(str(card["meta"]))}</text>

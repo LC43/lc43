@@ -106,23 +106,23 @@
 <table width="100%" cellpadding="18" cellspacing="0" border="0">
   <tr>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/"><img src="./assets/ai-lab-cards-v2/caro5.svg" alt="Caro5 — board game AI trained through self play, with ONNX inference and search" width="100%" /></a>
+      <a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/"><img src="./assets/ai-lab-cards-v3/caro5.svg" alt="Caro5 — board game AI trained through self play, with ONNX inference and search" width="100%" /></a>
     </td>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <img src="./assets/ai-lab-cards-v2/highway.svg" alt="Highway — local semantic search and fact checking evaluated against human labelled claims" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <a href="https://goodomens.studio/dragon-den/"><img src="./assets/ai-lab-cards-v2/dragon-den.svg" alt="Dragon Den — AI powered video commentary with dragon personas, live chat, and LoRA fine tuning" width="100%" /></a>
-    </td>
-    <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <a href="https://wp-team-finder.pages.dev/"><img src="./assets/ai-lab-cards-v2/wp-teams.svg" alt="WP Teams — AI assisted contributor team finder for WordPress" width="100%" /></a>
+      <img src="./assets/ai-lab-cards-v3/highway.svg" alt="Highway — local semantic search and fact checking evaluated against human labelled claims" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <img src="./assets/ai-lab-cards-v2/kampyr.svg" alt="Kampyr — experimental local console for coding agent sessions" width="100%" />
+      <a href="https://goodomens.studio/dragon-den/"><img src="./assets/ai-lab-cards-v3/dragon-den.svg" alt="Dragon Den — AI powered video commentary with dragon personas, live chat, and LoRA fine tuning" width="100%" /></a>
+    </td>
+    <td width="50%" valign="top" bgcolor="#F7F3EA">
+      <a href="https://wp-team-finder.pages.dev/"><img src="./assets/ai-lab-cards-v3/wp-teams.svg" alt="WP Teams — AI assisted contributor team finder for WordPress" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" bgcolor="#F7F3EA">
+      <img src="./assets/ai-lab-cards-v3/kampyr.svg" alt="Kampyr — experimental local console for coding agent sessions" width="100%" />
     </td>
   </tr>
 </table>
