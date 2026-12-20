@@ -21,7 +21,7 @@ PANEL_SPECS = [
     ("saltus", "project-saltus-card.svg", "#182033", 0.90, 0.80, None),
     ("zuhora", "project-zuhora-mark.svg", "#0D0A1A", 0.48, 0.78, None),
     ("alkimas", "project-alkimas-mark.svg", "#10142B", 0.48, 0.78, "project-source/alkimas-stars.png"),
-    ("interactive-globes", "project-interactive-globes.svg", "#0D1025", 0.90, 0.80, None),
+    ("interactive-globes", "project-source/interactive-globes.webp", "#0D1025", 1.0, 1.0, None),
 ]
 
 
