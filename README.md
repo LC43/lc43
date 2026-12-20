@@ -106,38 +106,26 @@
 <table width="100%" cellpadding="18" cellspacing="0" border="0">
   <tr>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <h3><font color="#2D6A00">◆</font> <a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5 ↗</a></h3>
-      <p>Board game AI trained through self play, with ONNX inference, search, and model generated commentary.</p>
-      <p><sub>AI · ONNX · SEARCH</sub></p>
+      <a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/"><img src="./assets/ai-lab-cards/caro5.svg" alt="Caro5 — board game AI trained through self play, with ONNX inference and search" width="100%" /></a>
     </td>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <h3><font color="#5420F5">◆ Highway</font></h3>
-      <p>A local semantic search and fact checking pipeline evaluated against human labelled claims.</p>
-      <p><sub>SEARCH · EVALUATION · LOCAL</sub></p>
+      <img src="./assets/ai-lab-cards/highway.svg" alt="Highway — local semantic search and fact checking evaluated against human labelled claims" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <h3><font color="#F06C9B">◆</font> <a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio ↗</a></h3>
-      <p>Video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</p>
-      <p><sub>VISION · TRANSCRIPTS · EVALUATION</sub></p>
+      <a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/"><img src="./assets/ai-lab-cards/commentary-studio.svg" alt="Commentary Studio — video analysis grounded in what happened on screen" width="100%" /></a>
     </td>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <h3><font color="#FF6A3D">◆</font> <a href="https://goodomens.studio/dragon-den/">Dragon Den ↗</a></h3>
-      <p>AI powered video commentary with live chat, generated dragon personas, personalized training data, and LoRA fine tuning.</p>
-      <p><sub>VIDEO · LORA · LIVE CHAT</sub></p>
+      <a href="https://goodomens.studio/dragon-den/"><img src="./assets/ai-lab-cards/dragon-den.svg" alt="Dragon Den — AI powered video commentary with dragon personas, live chat, and LoRA fine tuning" width="100%" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <h3><font color="#6B3CFF">◆</font> <a href="https://wp-team-finder.pages.dev/">WP Teams ↗</a></h3>
-      <p>AI assisted contributor team finder that helps people discover where they can contribute to WordPress.</p>
-      <p><sub>WORDPRESS · MATCHING · OPEN SOURCE</sub></p>
+      <a href="https://wp-team-finder.pages.dev/"><img src="./assets/ai-lab-cards/wp-teams.svg" alt="WP Teams — AI assisted contributor team finder for WordPress" width="100%" /></a>
     </td>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <h3><font color="#2CC9B8">◆ Kampyr</font></h3>
-      <p>An experimental local console for coding agent sessions, project context, usage, and handoffs.</p>
-      <p><sub>EXPERIMENTAL · AGENTS · LOCAL</sub></p>
+      <img src="./assets/ai-lab-cards/kampyr.svg" alt="Kampyr — experimental local console for coding agent sessions" width="100%" />
     </td>
   </tr>
 </table>
