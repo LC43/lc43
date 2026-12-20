@@ -38,12 +38,14 @@
           <img src="./assets/project-panels/superstatica.webp" alt="Superstatica project slide artwork" width="100%" />
           <h3>Superstatica</h3>
           <p>A deployment service for static sites built with Go and PostgreSQL. It runs automated checks, promotes releases atomically, supports rollback, and connects to a WordPress dashboard.</p>
+          <p><sub>GO · PHP · WORDPRESS · POSTGRESQL</sub></p>
           <p><a href="https://superstatica.com/">Explore ↗</a></p>
         </td>
         <td width="50%" valign="top">
           <img src="./assets/project-panels/omensui.webp" alt="Omens UI project slide artwork" width="100%" />
           <h3>Omens UI</h3>
           <p>A typed React form engine that turns Codestar and Saltus-style configuration into modern WordPress admin screens.</p>
+          <p><sub>REACT · TYPESCRIPT · WORDPRESS</sub></p>
           <p><a href="https://omensui.com/">Visit Omens UI ↗</a></p>
         </td>
       </tr>
@@ -52,12 +54,14 @@
           <img src="./assets/project-panels/saltus.webp" alt="Saltus project slide artwork" width="100%" />
           <h3>Saltus Framework</h3>
           <p>A modular foundation for WordPress plugins and themes. I helped design the framework and modernize it for headless and API-driven projects.</p>
+          <p><sub>PHP · WORDPRESS · HEADLESS API</sub></p>
           <p><a href="https://saltus.dev/">Visit Saltus ↗</a></p>
         </td>
         <td width="50%" valign="top">
           <img src="./assets/project-panels/zuhora.webp" alt="Zuhora project slide artwork" width="100%" />
           <h3>Zuhora</h3>
           <p>A world-time planner that makes overlapping working hours visible through a precise, celestial interface.</p>
+          <p><sub>REACT · TYPESCRIPT · THREE.JS · INDEXEDDB</sub></p>
           <p><a href="https://zuhora.com/">Visit Zuhora ↗</a></p>
         </td>
       </tr>
@@ -66,12 +70,14 @@
           <img src="./assets/project-panels/alkimas.webp" alt="Alkimas project slide artwork" width="100%" />
           <h3>Alkimas</h3>
           <p>An installable currency converter and receipt tool. It reads rates from menus and receipts, works offline, and keeps its calculations decimal-exact.</p>
+          <p><sub>REACT · TYPESCRIPT · PWA · INDEXEDDB</sub></p>
           <p><a href="https://alkimas.com/">Visit Alkimas ↗</a></p>
         </td>
         <td width="50%" valign="top">
           <img src="./assets/project-panels/interactive-globes.webp" alt="Interactive Globes showing a dark 3D globe interface with orbiting rings and highlighted locations" width="100%" />
           <h3>Interactive Globes</h3>
           <p>A WordPress plugin for adding interactive 3D globes and data-driven world maps to a site.</p>
+          <p><sub>WORDPRESS · REACT · GLOBE.GL</sub></p>
           <p><a href="https://wpinteractiveglobes.com/">Visit Interactive Globes ↗</a></p>
         </td>
       </tr>
