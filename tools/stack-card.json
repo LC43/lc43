@@ -12,38 +12,42 @@
       "tools": [
         ["PHP", "php"],
         ["WordPress", "wordpress"],
-        ["Composer", "composer"],
         ["Gutenberg", "gutenberg"],
         ["JavaScript", "javascript"],
         ["TypeScript", "typescript"],
-        ["React", "react"],
         ["Go", "go"],
-        ["PostgreSQL", "postgresql"],
+        ["Rust", "rust"],
         ["Python", "python"],
-        ["Linux", "linux"],
-        ["Nginx", "nginx"]
+        ["Bun", "bun"],
+        ["Tauri", "tauri"]
       ]
     },
     {
-      "label": "AI & INTEGRATIONS",
+      "label": "FRAMEWORKS & AI",
       "tools": [
-        ["Hugging Face", "huggingface"],
-        ["PyTorch", "pytorch"],
-        ["ONNX", "onnx"],
+        ["React", "react"],
+        ["Vite", "vite"],
+        ["FastAPI", "fastapi"],
+        ["Three.js", "threedotjs"],
+        ["OpenAI", "openai"],
+        ["Modal", "modal"],
         ["MCP", "modelcontextprotocol"],
-        ["REST APIs", "postman"]
+        ["PostgreSQL", "postgresql"],
+        ["Dexie.js", "dexie"],
+        ["Zod", "zod"]
       ]
     },
     {
       "label": "QUALITY & DELIVERY",
       "tools": [
         ["PHPStan · PHPCS", "php"],
-        ["Jest", "jest"],
+        ["Storybook", "storybook"],
         ["Vitest", "vitest"],
         ["Playwright", "playwright"],
-        ["GitHub Actions", "githubactions"],
-        ["Git", "git"],
         ["Docker", "docker"],
+        ["Git", "git"],
+        ["GitHub Actions", "githubactions"],
+        ["Composer", "composer"],
         ["WCAG · ARIA", "accessibility"]
       ]
     }
