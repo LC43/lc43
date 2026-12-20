@@ -99,19 +99,23 @@
 
 <table width="100%" cellpadding="8" cellspacing="0" border="0" bgcolor="#0D1117">
   <tr>
-    <td width="33%" valign="top">
+    <td width="100%" valign="top">
       <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
         <tr><td bgcolor="#C6FF4A"><h3>◆ <a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5 ↗</a></h3></td></tr>
         <tr><td><p>Board game AI trained through self play, with ONNX inference, search, and model generated commentary.</p><p><sub>AI · ONNX · SEARCH</sub></p></td></tr>
       </table>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
       <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
         <tr><td bgcolor="#5420F5"><h3><font color="#FFFFFF">◆ Highway</font></h3></td></tr>
         <tr><td><p>A local semantic search and fact checking pipeline evaluated against human labelled claims.</p><p><sub>SEARCH · EVALUATION · LOCAL</sub></p></td></tr>
       </table>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
       <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
         <tr><td bgcolor="#F06C9B"><h3>◆ <a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio ↗</a></h3></td></tr>
         <tr><td><p>Video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</p><p><sub>VISION · TRANSCRIPTS · EVALUATION</sub></p></td></tr>
@@ -119,19 +123,23 @@
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="100%" valign="top">
       <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
         <tr><td bgcolor="#FF6A3D"><h3>◆ <a href="https://goodomens.studio/dragon-den/">Dragon Den ↗</a></h3></td></tr>
         <tr><td><p>AI powered video commentary with live chat, generated dragon personas, personalized training data, and LoRA fine tuning.</p><p><sub>VIDEO · LORA · LIVE CHAT</sub></p></td></tr>
       </table>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
       <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#6B3CFF">
         <tr><td bgcolor="#6B3CFF"><h3><font color="#FFFFFF">◆ <a href="https://wp-team-finder.pages.dev/"><font color="#FFFFFF">WP Teams ↗</font></a></font></h3></td></tr>
         <tr><td bgcolor="#F7F3EA"><p>AI assisted contributor team finder that helps people discover where they can contribute to WordPress.</p><p><sub>WORDPRESS · MATCHING · OPEN SOURCE</sub></p></td></tr>
       </table>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
       <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
         <tr><td bgcolor="#2CC9B8"><h3>◆ Kampyr</h3></td></tr>
         <tr><td><p>An experimental local console for coding agent sessions, project context, usage, and handoffs.</p><p><sub>EXPERIMENTAL · AGENTS · LOCAL</sub></p></td></tr>
