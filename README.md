@@ -69,7 +69,7 @@
           <p><a href="https://alkimas.com/">Visit Alkimas ↗</a></p>
         </td>
         <td width="50%" valign="top">
-          <img src="./assets/project-panels/interactive-globes.webp" alt="Interactive Globes artwork from the Good Omens plugins page" width="100%" />
+          <img src="./assets/project-panels/interactive-globes.webp" alt="Interactive Globes showing a dark 3D globe interface with orbiting rings and highlighted locations" width="100%" />
           <h3>Interactive Globes</h3>
           <p>A WordPress plugin for adding interactive 3D globes and data-driven world maps to a site.</p>
           <p><a href="https://wpinteractiveglobes.com/">Visit Interactive Globes ↗</a></p>
@@ -102,6 +102,8 @@
           <li><strong><a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5</a></strong> — board game AI trained through self play, with ONNX inference, search, and model generated commentary.</li>
           <li><strong>Highway</strong> — a local semantic search and fact checking pipeline evaluated against human labelled claims.</li>
           <li><strong><a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio</a></strong> — video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</li>
+          <li><strong><a href="https://goodomens.studio/dragon-den/">Dragon Den</a></strong> — an AI powered video commentary system with live chat, generated dragon personas, a personalized training set, and LoRA fine tuning.</li>
+          <li><strong><a href="https://wp-team-finder.pages.dev/">WP Teams</a></strong> — an AI assisted contributor team finder that helps people discover where they can contribute to WordPress.</li>
           <li><strong>Kampyr</strong> — an experimental local console for coding-agent sessions, project context, usage, and handoffs; still in active development.</li>
         </ul>
   </td></tr>
