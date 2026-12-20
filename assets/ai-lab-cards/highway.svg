@@ -5,14 +5,13 @@
   <rect x="28" y="22" width="1144" height="856" rx="54" fill="#16494C" stroke="#2E6665" stroke-width="3"/>
   <rect x="54" y="48" width="1092" height="326" rx="43" fill="#F0E2C0"/>
   <circle cx="1033" cy="92" r="116" fill="#FFFFFF" opacity=".12"/>
-  <text x="88" y="290" class="initial">H</text>
   <circle cx="1042" cy="105" r="48" fill="#0C3134"/>
   <path d="M1020 127L1065 82M1037 82H1065V110" fill="none" stroke="#F0E2C0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="86" y="610" class="title">Highway</text>
-  <text x="86" y="706" class="description">Local semantic search and fact checking</text><text x="86" y="738" class="description">evaluated against human labelled claims.</text>
-  <text x="86" y="828" class="meta">★  SEARCH   ·   EVALUATION   ·   LOCAL</text>
+  <text x="88" y="205" class="header-title">Highway</text>
+  <text x="86" y="610" class="description">Local semantic search and fact checking</text><text x="86" y="642" class="description">evaluated against human labelled claims.</text>
+  <text x="86" y="732" class="meta">★  SEARCH   ·   EVALUATION   ·   LOCAL</text>
   <style>
-    .initial { font: 700 252px Arial, Helvetica, sans-serif; fill: #101010; letter-spacing: -18px; }
+    .header-title { font: 700 76px Arial, Helvetica, sans-serif; fill: #0C3134; letter-spacing: -2px; }
     .title { font: 700 44px Arial, Helvetica, sans-serif; fill: #F6ECD0; }
     .description { font: 400 28px Arial, Helvetica, sans-serif; fill: #D7D1BF; }
     .meta { font: 700 18px Arial, Helvetica, sans-serif; fill: #E08A3C; letter-spacing: 1px; }

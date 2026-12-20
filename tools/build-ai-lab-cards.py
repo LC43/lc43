@@ -14,7 +14,6 @@ CARDS = [
     {
         "slug": "caro5",
         "title": ["Caro5"],
-        "initial": "C",
         "color": "#E9D8B3",
         "description": [
             "Board game AI trained through self play,",
@@ -32,17 +31,6 @@ CARDS = [
             "evaluated against human labelled claims.",
         ],
         "meta": "★  SEARCH   ·   EVALUATION   ·   LOCAL",
-    },
-    {
-        "slug": "commentary-studio",
-        "title": ["Commentary", "Studio"],
-        "initial": "C",
-        "color": "#F6ECD0",
-        "description": [
-            "Video analysis grounded in what happened",
-            "on screen, using transcripts and vision.",
-        ],
-        "meta": "★  VISION   ·   TRANSCRIPTS   ·   EVALUATION",
     },
     {
         "slug": "dragon-den",
@@ -84,12 +72,11 @@ def build_card(card: dict[str, object]) -> str:
     title = [str(line) for line in card["title"]]
     description = [str(line) for line in card["description"]]
     color = str(card["color"])
-    initial = escape(str(card["initial"]))
     title_svg = "".join(
-        f'<text x="86" y="{610 + index * 48}" class="title">{escape(line)}</text>'
+        f'<text x="88" y="{205 + index * 62}" class="header-title">{escape(line)}</text>'
         for index, line in enumerate(title)
     )
-    description_y = 706 + max(0, len(title) - 1) * 22
+    description_y = 610
     description_svg = "".join(
         f'<text x="86" y="{description_y + index * 32}" class="description">{escape(line)}</text>'
         for index, line in enumerate(description)
@@ -103,14 +90,13 @@ def build_card(card: dict[str, object]) -> str:
   <rect x="28" y="22" width="1144" height="856" rx="54" fill="#16494C" stroke="#2E6665" stroke-width="3"/>
   <rect x="54" y="48" width="1092" height="326" rx="43" fill="{color}"/>
   <circle cx="1033" cy="92" r="116" fill="#FFFFFF" opacity=".12"/>
-  <text x="88" y="290" class="initial">{initial}</text>
   <circle cx="1042" cy="105" r="48" fill="#0C3134"/>
   <path d="M1020 127L1065 82M1037 82H1065V110" fill="none" stroke="{color}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   {title_svg}
   {description_svg}
   <text x="86" y="{meta_y}" class="meta">{escape(str(card["meta"]))}</text>
   <style>
-    .initial {{ font: 700 252px Arial, Helvetica, sans-serif; fill: #101010; letter-spacing: -18px; }}
+    .header-title {{ font: 700 76px Arial, Helvetica, sans-serif; fill: #0C3134; letter-spacing: -2px; }}
     .title {{ font: 700 44px Arial, Helvetica, sans-serif; fill: #F6ECD0; }}
     .description {{ font: 400 28px Arial, Helvetica, sans-serif; fill: #D7D1BF; }}
     .meta {{ font: 700 18px Arial, Helvetica, sans-serif; fill: #E08A3C; letter-spacing: 1px; }}
