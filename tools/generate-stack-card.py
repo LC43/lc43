@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import html
 import json
 import re
@@ -16,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ICON_DIR = ROOT / "assets" / "tech"
 DEFAULT_CONFIG = ROOT / "tools" / "stack-card.json"
 DEFAULT_OUTPUT = ROOT / "assets" / "tech-stack.svg"
+FONT_FILE = ROOT / "assets" / "fonts" / "oswald-latin.woff2"
 WIDTH = 900
 PAD = 32
 COLS = 6
@@ -50,6 +52,18 @@ def read_icon(icon_name: str) -> tuple[str, str, str]:
     return view_box, fill, contents
 
 
+def embedded_font_face() -> str:
+    if not FONT_FILE.is_file():
+        raise ValueError(f"Missing font file: {FONT_FILE.relative_to(ROOT)}")
+    encoded = base64.b64encode(FONT_FILE.read_bytes()).decode("ascii")
+    return (
+        "<style>"
+        "@font-face{font-family:'Oswald';font-style:normal;font-weight:400 700;"
+        f"src:url(data:font/woff2;base64,{encoded}) format('woff2');}}"
+        "</style>"
+    )
+
+
 def render(config: dict) -> str:
     categories = config.get("categories")
     if not isinstance(categories, list) or not categories:
@@ -74,11 +88,11 @@ def render(config: dict) -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" role="img" aria-labelledby="title desc">',
         f'<title id="title">{escape(title)}</title>',
         f'<desc id="desc">{escape(subtitle)}. {total_tools} tools in {len(categories)} groups.</desc>',
-        '<defs><clipPath id="card"><rect x="1" y="1" width="898" height="%d" rx="24"/></clipPath></defs>' % (height - 2),
+        '<defs><clipPath id="card"><rect x="1" y="1" width="898" height="%d" rx="24"/></clipPath>%s</defs>' % (height - 2, embedded_font_face()),
         f'<rect x="1" y="1" width="898" height="{height - 2}" rx="24" fill="{colors["background"]}" stroke="#343434"/>',
         f'<g clip-path="url(#card)"><circle cx="895" cy="%d" r="150" fill="{colors["accent"]}" fill-opacity=".10"/><circle cx="895" cy="%d" r="126" fill="none" stroke="{colors["accent"]}" stroke-opacity=".25"/><circle cx="895" cy="%d" r="104" fill="none" stroke="{colors["accent"]}" stroke-opacity=".2"/></g>' % (height, height, height),
-        f'<text x="{PAD}" y="47" fill="{colors["text"]}" font-family="Arial, sans-serif" font-size="25" font-weight="700">{escape(title)}</text>',
-        f'<text x="{PAD}" y="69" fill="{colors["muted"]}" font-family="Arial, sans-serif" font-size="12">{escape(subtitle)}</text>',
+        f'<text x="{PAD}" y="47" fill="{colors["text"]}" font-family="Oswald, Arial, sans-serif" font-size="25" font-weight="700">{escape(title)}</text>',
+        f'<text x="{PAD}" y="69" fill="{colors["muted"]}" font-family="Oswald, Arial, sans-serif" font-size="12">{escape(subtitle)}</text>',
         f'<text x="{WIDTH - PAD}" y="46" fill="{colors["muted"]}" font-family="monospace" font-size="11" text-anchor="end">{total_tools} TOOLS</text>',
     ]
 
@@ -88,7 +102,7 @@ def render(config: dict) -> str:
         tools = category.get("tools", [])
         if not isinstance(tools, list):
             raise ValueError(f"Tools for {label} must be a list")
-        out.append(f'<text x="{PAD}" y="{y}" fill="{colors["accent"]}" font-family="monospace" font-size="10" letter-spacing="1.1">{escape(label)}</text>')
+        out.append(f'<text x="{PAD}" y="{y}" fill="{colors["accent"]}" font-family="Oswald, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">{escape(label)}</text>')
         out.append(f'<line x1="{PAD}" y1="{y + 9}" x2="{WIDTH - PAD}" y2="{y + 9}" stroke="{colors["surface"]}"/>')
         grid_y = y + 18
         for index, tool in enumerate(tools):
