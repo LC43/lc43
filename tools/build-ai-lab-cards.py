@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "assets" / "ai-lab-cards"
+OUTPUT = ROOT / "assets" / "ai-lab-cards-v2"
 
 CARDS = [
     {
