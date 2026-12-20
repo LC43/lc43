@@ -95,18 +95,49 @@
 
 <img src="./assets/section-lab.svg" alt="The AI lab" width="100%" />
 
-<table width="100%" cellpadding="24" cellspacing="0" border="0">
-  <tr><td>
-        <p>I use side projects to test ideas, learn unfamiliar systems, and turn questions into working software.</p>
-        <ul>
-          <li><strong><a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5</a></strong> — board game AI trained through self play, with ONNX inference, search, and model generated commentary.</li>
-          <li><strong>Highway</strong> — a local semantic search and fact checking pipeline evaluated against human labelled claims.</li>
-          <li><strong><a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio</a></strong> — video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</li>
-          <li><strong><a href="https://goodomens.studio/dragon-den/">Dragon Den</a></strong> — an AI powered video commentary system with live chat, generated dragon personas, a personalized training set, and LoRA fine tuning.</li>
-          <li><strong><a href="https://wp-team-finder.pages.dev/">WP Teams</a></strong> — an AI assisted contributor team finder that helps people discover where they can contribute to WordPress.</li>
-          <li><strong>Kampyr</strong> — an experimental local console for coding-agent sessions, project context, usage, and handoffs; still in active development.</li>
-        </ul>
-  </td></tr>
+<p>I use side projects to test ideas, learn unfamiliar systems, and turn questions into working software.</p>
+
+<table width="100%" cellpadding="8" cellspacing="0" border="0" bgcolor="#0D1117">
+  <tr>
+    <td width="33%" valign="top">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
+        <tr><td bgcolor="#C6FF4A"><h3>◆ <a href="https://goodomens.studio/blog/i-trained-a-board-game-ai-from-zero-using-self-play-and-broke-it-several-times-first/">Caro5 ↗</a></h3></td></tr>
+        <tr><td><p>Board game AI trained through self play, with ONNX inference, search, and model generated commentary.</p><p><sub>AI · ONNX · SEARCH</sub></p></td></tr>
+      </table>
+    </td>
+    <td width="33%" valign="top">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
+        <tr><td bgcolor="#5420F5"><h3><font color="#FFFFFF">◆ Highway</font></h3></td></tr>
+        <tr><td><p>A local semantic search and fact checking pipeline evaluated against human labelled claims.</p><p><sub>SEARCH · EVALUATION · LOCAL</sub></p></td></tr>
+      </table>
+    </td>
+    <td width="33%" valign="top">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
+        <tr><td bgcolor="#F06C9B"><h3>◆ <a href="https://goodomens.studio/blog/keeping-a-vision-pipeline-honest-three-hallucination-guards-i-built-for-a-video-captioning-agent/">Commentary Studio ↗</a></h3></td></tr>
+        <tr><td><p>Video analysis grounded in what happened on screen, using transcripts, vision models, and fixed runtime evaluation.</p><p><sub>VISION · TRANSCRIPTS · EVALUATION</sub></p></td></tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
+        <tr><td bgcolor="#FF6A3D"><h3>◆ <a href="https://goodomens.studio/dragon-den/">Dragon Den ↗</a></h3></td></tr>
+        <tr><td><p>AI powered video commentary with live chat, generated dragon personas, personalized training data, and LoRA fine tuning.</p><p><sub>VIDEO · LORA · LIVE CHAT</sub></p></td></tr>
+      </table>
+    </td>
+    <td width="33%" valign="top">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#6B3CFF">
+        <tr><td bgcolor="#6B3CFF"><h3><font color="#FFFFFF">◆ <a href="https://wp-team-finder.pages.dev/"><font color="#FFFFFF">WP Teams ↗</font></a></font></h3></td></tr>
+        <tr><td bgcolor="#F7F3EA"><p>AI assisted contributor team finder that helps people discover where they can contribute to WordPress.</p><p><sub>WORDPRESS · MATCHING · OPEN SOURCE</sub></p></td></tr>
+      </table>
+    </td>
+    <td width="33%" valign="top">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F3EA">
+        <tr><td bgcolor="#2CC9B8"><h3>◆ Kampyr</h3></td></tr>
+        <tr><td><p>An experimental local console for coding agent sessions, project context, usage, and handoffs.</p><p><sub>EXPERIMENTAL · AGENTS · LOCAL</sub></p></td></tr>
+      </table>
+    </td>
+  </tr>
 </table>
 
 <br />
@@ -116,7 +147,6 @@
     <h2>Technology &amp; tools</h2>
     <p><img src="./assets/tech-stack.svg" alt="Technology stack: languages and platforms, AI and integrations, quality and delivery" width="100%" /></p>
     <p>Also: headless WordPress, keyboard and screen-reader support, legacy modernization, logging, production debugging, engineering delivery, mentoring, and technical documentation.</p>
-    <p><sub>Stack card: <code>python3 tools/generate-stack-card.py</code> · Project panels: <code>python3 tools/build-project-panels.py</code></sub></p>
     <p>My engineering approach is practical: understand the system, define the risk, make the smallest change that improves it, and leave behind checks and documentation that help the next person.</p>
   </td></tr>
 </table>
