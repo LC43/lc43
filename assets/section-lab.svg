@@ -8,5 +8,5 @@
   <path d="M1080 38v74M1043 75h74" stroke="#E08A3C" stroke-opacity=".65"/>
   <path d="M1080 29l6 40 40 6-40 6-6 40-6-40-40-6 40-6 6-40Z" fill="#E08A3C"/>
   <text x="52" y="61" fill="#E08A3C" font-family="Georgia, serif" font-size="18" font-style="italic">Experiments, evaluation, and useful questions</text>
-  <text x="48" y="112" fill="#E9D8B3" font-family="Oswald, Arial, sans-serif" font-size="52" letter-spacing="-1">THE AI LAB</text>
+  <text x="48" y="112" fill="#E9D8B3" font-family="Oswald, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">THE AI LAB</text>
 </svg>

@@ -6,5 +6,5 @@
   <path d="M1015 24h135M1082 24v102M1015 126h135" stroke="#C0651A" stroke-width="2" stroke-opacity=".6"/>
   <path d="M1082 40l6 32 32 6-32 6-6 32-6-32-32-6 32-6 6-32Z" fill="#C0651A"/>
   <text x="52" y="61" fill="#8F4711" font-family="Georgia, serif" font-size="18" font-style="italic">Selected work · products and platforms</text>
-  <text x="48" y="112" fill="#16494C" font-family="Oswald, Arial, sans-serif" font-size="52" letter-spacing="-1">BUILT IN THE OPEN</text>
+  <text x="48" y="112" fill="#16494C" font-family="Oswald, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">BUILT IN THE OPEN</text>
 </svg>

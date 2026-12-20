@@ -7,5 +7,5 @@
   <circle cx="1075" cy="75" r="78" stroke="#16494C" stroke-opacity=".18"/>
   <path d="M1075 30l7 38 38 7-38 7-7 38-7-38-38-7 38-7 7-38Z" fill="#C0651A"/>
   <text x="52" y="61" fill="#C0651A" font-family="Georgia, serif" font-size="18" font-style="italic">✳ The work in progress</text>
-  <text x="48" y="112" fill="#16494C" font-family="Oswald, Arial, sans-serif" font-size="52" letter-spacing="-1">CURRENTLY BUILDING</text>
+  <text x="48" y="112" fill="#16494C" font-family="Oswald, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">CURRENTLY BUILDING</text>
 </svg>
