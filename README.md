@@ -114,7 +114,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
-      <a href="https://goodomens.studio/dragon-den/"><img src="./assets/ai-lab-cards-v5/dragon-den.svg" alt="Dragon Den — AI powered video commentary with dragon personas, live chat, and LoRA fine tuning" width="100%" /></a>
+      <img src="./assets/ai-lab-cards-v5/dragon-den.svg" alt="Dragon Den — AI powered video commentary with dragon personas, live chat, and LoRA fine tuning" width="100%" />
+      <p align="center"><em>Ask me about it.</em></p>
     </td>
     <td width="50%" valign="top" bgcolor="#F7F3EA">
       <a href="https://wp-team-finder.pages.dev/"><img src="./assets/ai-lab-cards-v5/wp-teams.svg" alt="WP Teams — AI assisted contributor team finder for WordPress" width="100%" /></a>
