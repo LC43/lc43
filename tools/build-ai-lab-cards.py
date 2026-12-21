@@ -78,10 +78,10 @@ def build_card(card: dict[str, object]) -> str:
     )
     description_y = 610
     description_svg = "".join(
-        f'<text x="86" y="{description_y + index * 64}" class="description">{escape(line)}</text>'
+        f'<text x="86" y="{description_y + index * 60}" class="description">{escape(line)}</text>'
         for index, line in enumerate(description)
     )
-    meta_y = description_y + len(description) * 64 + 58
+    meta_y = description_y + len(description) * 60 + 58
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
   <title id="title">{escape(" ".join(title))} AI Lab project card</title>
@@ -98,7 +98,7 @@ def build_card(card: dict[str, object]) -> str:
   <style>
     .header-title {{ font: 700 76px Arial, Helvetica, sans-serif; fill: #0C3134; letter-spacing: -2px; }}
     .title {{ font: 700 44px Arial, Helvetica, sans-serif; fill: #F6ECD0; }}
-    .description {{ font: 400 56px Arial, Helvetica, sans-serif; fill: #D7D1BF; }}
+    .description {{ font: 400 52px Arial, Helvetica, sans-serif; fill: #D7D1BF; }}
     .meta {{ font: 700 36px Arial, Helvetica, sans-serif; fill: #E08A3C; letter-spacing: 1px; }}
   </style>
 </svg>

@@ -8,12 +8,12 @@
   <circle cx="960" cy="180" r="48" fill="#0C3134"/>
   <path d="M938 202L983 157M955 157H983V185" fill="none" stroke="#E9D8B3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="88" y="205" class="header-title">Caro5</text>
-  <text x="86" y="610" class="description">Board game AI trained through self play,</text><text x="86" y="674" class="description">with ONNX inference and search.</text>
-  <text x="86" y="796" class="meta">★  AI   ·   ONNX   ·   SEARCH</text>
+  <text x="86" y="610" class="description">Board game AI trained through self play,</text><text x="86" y="670" class="description">with ONNX inference and search.</text>
+  <text x="86" y="788" class="meta">★  AI   ·   ONNX   ·   SEARCH</text>
   <style>
     .header-title { font: 700 76px Arial, Helvetica, sans-serif; fill: #0C3134; letter-spacing: -2px; }
     .title { font: 700 44px Arial, Helvetica, sans-serif; fill: #F6ECD0; }
-    .description { font: 400 56px Arial, Helvetica, sans-serif; fill: #D7D1BF; }
+    .description { font: 400 52px Arial, Helvetica, sans-serif; fill: #D7D1BF; }
     .meta { font: 700 36px Arial, Helvetica, sans-serif; fill: #E08A3C; letter-spacing: 1px; }
   </style>
 </svg>
